@@ -8,7 +8,7 @@ Mostly backend and infrastructure work — Go, Python and TypeScript, with Postg
 
 **[24NewsRO](https://24newsro.ro)** — news aggregation platform scaled to **30,000+ monthly active users within two months**, processing 5,000+ articles weekly at 99.9% uptime. Article deduplication built on PostgreSQL full-text search cut duplicate content by 85%.
 
-**[EngageTrack](https://engagetrack.net)** — revenue-first web analytics platform. A Go event-ingestion API handling **1,000,000+ batched events per month** in production, fed by a 3 KB vanilla-JavaScript tracking snippet with negligible impact on client-side rendering.
+**[EngageTrack](https://engagetrack.net)** — revenue-first web analytics platform. A Go event-ingestion API handling **1,000,000+ batched events per month** in production, fed by a sub-2 KB vanilla-JavaScript tracking snippet with negligible impact on client-side rendering.
 
 **Distributed display management** — a Next.js dashboard over a Go and WebSockets backend, synchronising content to Flutter clients across multiple locations in **under 100 ms**.
 
