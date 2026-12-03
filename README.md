@@ -22,6 +22,10 @@ Mostly backend work: Go, Python and TypeScript, with PostgreSQL and Docker under
 
 `Go` · `Python` · `TypeScript` · `C++` · `C#` · `PostgreSQL` · `Docker` · `Laravel` · `React` · `Next.js` · `Flutter`
 
+### 2026 on GitHub
+
+<a href="https://git-wrapped.com/profiles/xVlad44"><img src="https://git-wrapped.com/api/github/wrapped-card?username=xVlad44&amp;theme=0" alt="My 2026 GitHub Wrapped" width="640"></a>
+
 ### Elsewhere
 
 [Portfolio](https://xvlad.dev) · [LinkedIn](https://linkedin.com/in/vladpls) · [Asuna Labs](https://asunalabs.com)
